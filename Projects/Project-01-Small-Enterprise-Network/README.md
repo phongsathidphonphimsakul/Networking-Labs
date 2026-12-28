@@ -38,7 +38,7 @@ The network separates IT and HR departments into different VLANs and provides in
 - [x] Trunk Configuration
 - [x] Inter-VLAN Routing
 - [x] DHCP Configuration
-- [ ] ACL Configuration
+- [x] ACL Configuration
 - [ ] Final Connectivity Testing
 
 ## Verification
