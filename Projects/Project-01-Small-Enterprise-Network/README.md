@@ -39,7 +39,7 @@ The network separates IT and HR departments into different VLANs and provides in
 - [x] Inter-VLAN Routing
 - [x] DHCP Configuration
 - [x] ACL Configuration
-- [ ] Final Connectivity Testing
+- [x] Final Connectivity Testing
 
 ## Verification
 - Verified router subinterfaces using `show ip interface brief`.
